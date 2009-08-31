@@ -1,0 +1,6 @@
+MINISTERIAL ORDER N° 20/18 OF 27/7/2009 DETERMINING THE MODALITIES OF CLASSIFYING PERSONS WITH DISABILITIES INTO BASIC CATEGORIES BASED ON THE DEGREE OF DISABILITY
+The Minister of Health,
+Pursuant to the Constitution of the Republic of Rwanda of 04 June 2003 as amended to date, especially in Articles 14, 120, 121 and 201;
+Pursuant to Law n° 01/2007 of 20/01/2007 relating to protection of disabled persons in general, especially in Article 2;
+After consideration and approval by the Cabinet, in its session of 19/06/2009;
+HEREBY ORDERS:
