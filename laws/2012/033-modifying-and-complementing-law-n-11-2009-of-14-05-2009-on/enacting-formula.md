@@ -1,0 +1,9 @@
+LAW N°33/2012 OF 30/08/2012 MODIFYING AND COMPLEMENTING LAW N° 11/2009 OF 14/05/2009 ON SECURITY INTERESTS IN MOVABLE PROPERTY
+We, KAGAME Paul, President of the Republic;
+THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
+THE PARLIAMENT:
+The Chamber of Deputies, in its session of 03 July 2012;
+Pursuant to the Constitution of the Republic of Rwanda of 04 June 2003 as amended to date, especially in Articles 29, 30, 62, 66, 67, 90, 92, 93, 94,108 and 201;
+Pursuant to Organic Law n° 53/2008 of 02/09/2008 establishing Rwanda Development Board (RDB) and determining its responsibilities, organization and functioning as modified and complemented to date;
+Having reviewed Law n° 11/2009 of 14/05/2009 on security interests in movable property, especially in Articles 17, 24 and 33;
+ADOPTS:
