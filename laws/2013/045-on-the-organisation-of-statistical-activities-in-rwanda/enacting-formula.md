@@ -1,0 +1,7 @@
+LAW N° 45/2013 OF 16/06/2013 ON THE ORGANISATION OF STATISTICAL ACTIVITIES IN RWANDA
+We, KAGAME Paul, President of the Republic;
+THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
+THE PARLIAMENT:
+The Chamber of Deputies, in its session of 24 May 2013;
+Pursuant to the Constitution of the Republic of Rwanda of 04 June 2003 as amended to date, especially in Articles 62, 66, 67, 90, 92, 93, 94, 108, 201 and 202;
+ADOPTS:
