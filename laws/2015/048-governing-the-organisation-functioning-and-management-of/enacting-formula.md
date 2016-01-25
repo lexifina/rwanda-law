@@ -1,0 +1,8 @@
+LAW N°48/2015 OF 23/11/2015 GOVERNING THE ORGANISATION, FUNCTIONING AND MANAGEMENT OF HEALTH INSURANCE SCHEMES IN RWANDA
+We, KAGAME Paul, President of the Republic;
+THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
+THE PARLIAMENT:
+The Chamber of Deputies, in its session of 11 September 2015;
+The Senate, in its session of 7 September 2015;
+Pursuant to the Constitution of the Republic of Rwanda of 04 June 2003 as amended to date, especially in Articles 9, 11, 41, 62, 66, 67, 88, 89, 90, 92, 93, 95,108, 118 and 201;
+ADOPTS:
