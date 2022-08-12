@@ -1,0 +1,7 @@
+LAW N° 015/2022 OF 29/06/2022 RELATING TO RESEARCH ON A HUMAN BEING
+We, KAGAME Paul, President of the Republic;
+THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
+THE PARLIAMENT:
+The Chamber of Deputies, in its sitting of 19 May 2022;
+Pursuant to the Constitution of the Republic of Rwanda of 2003 revised in 2015, especially in Articles 13, 14, 23, 53, 64, 69, 70, 88, 90, 91, 93, 106, 120, 121, 122 and 176;
+ADOPTS:
