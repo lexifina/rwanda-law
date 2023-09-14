@@ -1,0 +1,9 @@
+LAW N° 048/2023 OF 05/09/2023 DETERMINING THE SOURCES OF REVENUE AND PROPERTY OF DECENTRALIZED ENTITIES
+We, KAGAME Paul, President of the Republic;
+THE PARLIAMENT HAS ADOPTED AND WE SANCTION, PROMULGATE THE FOLLOWING LAW AND ORDER IT BE PUBLISHED IN THE OFFICIAL GAZETTE OF THE REPUBLIC OF RWANDA
+THE PARLIAMENT:
+The Chamber of Deputies, in its sitting of 20 July 2023;
+Pursuant to the Constitution of the Republic of Rwanda;
+Having Reviewed Law n° 75/2018 of 07/09/2018 determining the sources of revenue and property of decentralized entities;
+ADOPTS:
+CHAPTERONE:GENERAL PROVISIONS
