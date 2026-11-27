@@ -1,11 +1,22 @@
-No licence is granted.
+Lexifina's work in this repository (the selection, arrangement, file layout, commit messages, documentation and
+tools) is dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
 
-The texts are from amategeko.gov.rw, whose terms of use say:
+The law texts are the English text of the Official Gazette of the Republic of Rwanda, as the Rwanda Law Reform
+Commission (RLRC) publishes it on amategeko.gov.rw. Their own terms:
 
-"All the content of this website is divided into two categories: legislation in force in Rwanda including international treaties and agreements ratified or acceded to by Rwanda and abrogated laws are property of Rwanda Law Reform Commission (RLRC) while Law reports and judgments are property of the Judiciary. These two are the only institutions allowed to make changes and updates on different features of this website."
+- Law n° 055/2024 of 20/06/2024 on the protection of intellectual property, Article 282 (Works excluded from
+  protection): "The protection of works does not extend to: (a) official texts of a legislative, administrative and
+  judicial nature, and official translations of such texts; ..." (Official Gazette n° Special of 31/07/2024;
+  https://apis.amategeko.gov.rw/v1/site/documents-files/6202).
 
-"The laws contained in this website, in any way, do not modify the authenticity of the texts of laws published in the Official Gazette of the Republic of Rwanda and therefore cannot replace them."
+- amategeko.gov.rw terms of use: "All the content of this website is divided into two categories: legislation in
+  force in Rwanda including international treaties and agreements ratified or acceded to by Rwanda and abrogated
+  laws are property of Rwanda Law Reform Commission (RLRC) while Law reports and judgments are property of the
+  Judiciary. These two are the only institutions allowed to make changes and updates on different features of this
+  website."
 
-The reuse terms are unclear. This repository is private; ask the Rwanda Law Reform Commission (RLRC) before publishing it.
+  "The laws contained in this website, in any way, do not modify the authenticity of the texts of laws published in
+  the Official Gazette of the Republic of Rwanda and therefore cannot replace them."
 
-The tools in tools/ are by Lexifina.
+The text published in the Official Gazette is the authentic one.
