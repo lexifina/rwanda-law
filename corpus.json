@@ -7,10 +7,11 @@
     "constitution",
     "laws",
     "ministerial-orders",
-    "presidential-orders"
+    "presidential-orders",
+    "prime-minister-orders"
   ],
   "history_from": "2009-04-13",
-  "record_to": "2026-09-11",
+  "record_to": "2026-11-13",
   "record_note": "English column of the trilingual Official Gazette, read from each PDF's own text layer (no OCR of ours; texts whose layer is the publisher's OCR say so in Text-source). Each law or order is filed as enacted on the day its own commencement article names; amendments are their own folders, except the replayed ones of the first builds. Texts whose layout or commencement could not be read are held. Complete national coverage is not asserted.",
   "in_force_trailer": "In-force",
   "built": "2026-10-28",
