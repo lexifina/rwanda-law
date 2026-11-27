@@ -1,19 +1,17 @@
 {
   "corpus": "rw/national/acts",
-  "name": "Rwandan law: the Constitution (from its 2015 revision) and the general statute governing public servants",
+  "name": "Rwandan law: the Constitution, laws, organic laws, decree-laws and presidential, prime minister's and ministerial orders from the Official Gazette, as the Rwanda Law Reform Commission publishes them",
   "label": "Rwanda",
   "language": "en",
   "acts": [
     "constitution",
-    "law-2020-017",
-    "evidence",
-    "contracts",
-    "criminal-procedure",
-    "companies"
+    "laws",
+    "ministerial-orders",
+    "presidential-orders"
   ],
-  "history_from": "2015-12-24",
+  "history_from": "2009-04-13",
   "record_to": "2026-04-24",
-  "record_note": "Constitution from the 2015 revision (2003-2010 texts are scans without a text layer), replaced as a whole by the 2023 revising act; Law n° 017/2020 with three amending laws replayed. English column of the trilingual Official Gazette; data retrieved 2026-10-28. Four additional selected acts are provided as enacted, with the 2023 criminal procedure and companies amendments replayed. Complete national coverage and all subsequent amendments are not asserted.",
+  "record_note": "English column of the trilingual Official Gazette, read from each PDF's own text layer (no OCR of ours; texts whose layer is the publisher's OCR say so in Text-source). Each law or order is filed as enacted on the day its own commencement article names; amendments are their own folders, except the replayed ones of the first builds. Texts whose layout or commencement could not be read are held. Complete national coverage is not asserted.",
   "in_force_trailer": "In-force",
   "built": "2026-10-28",
   "dates": {
@@ -38,8 +36,8 @@
   "replayed": true,
   "tool": "tools/on_date.py",
   "citation": {
-    "file": "([a-z0-9-]+)/art-0*([0-9]+)(?:-bis|-ter|-quater)?\\.md",
-    "cites": "[Aa]rticle {n}([^0-9]|$)"
+    "file": "((?:[a-z-]+/[0-9]{4}/[^/]+)|constitution)/art-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(Article|art\\.?) ?{n}\\b"
   },
   "checked_on": "2026-10-28",
   "history": "replayed",
