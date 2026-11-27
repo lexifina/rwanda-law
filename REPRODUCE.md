@@ -1,5 +1,7 @@
 # Reproducing this repository
 
+**From 2026-11-27** the laws and orders after the first builds are appended by a runner (kept with Lexifina's build scripts, not in this repository): `rw_fetch.py` lists every file of the RLRC library (`https://apis.amategeko.gov.rw/v1/site/documents/search?name=&start=N&length=500`, 6,901 files on 2026-11-27: laws in force, laws no longer in force, judgments, law reports) and fetches the metadata and PDF of each law and order, one request in flight about a second apart, more only after ten clean minutes; `rw_extract.py` (the extractor below, with its additions in the docstring) reads the English column; `rw_build.py` files each text as enacted in `<type>/<year>/<number>-<slug>/` (STRUCTURE.md) and dates it by its commencement article, holding any text whose article sequence, commencement or layout it cannot read. The flat folders of the first builds were moved there by one pure-rename commit; the tools below predate that rename and use the old folder names.
+
 Built by `tools/build.py` from the Rwanda Law Reform Commission's open API on amategeko.gov.rw. Data retrieved
 2026-10-28.
 

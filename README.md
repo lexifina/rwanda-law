@@ -9,20 +9,20 @@ The law of Rwanda as a git history: one file per article, one commit per version
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Rwanda's national law, which global-law reads at `rwanda/national/acts/`.
 
-**What is in it now:** six acts from the Official Gazette, with 12 versions from 23 January 2012 to 24 April 2026: the Constitution (its 2015 revision and its 2023 revision); Law n° 017/2020 establishing the general statute governing public servants, with its three amending laws (019/2020, 052/2024, 017/2026); Law n° 027/2019 relating to the criminal procedure, amended by Law n° 058/2023; Law n° 007/2021 governing companies, amended by Law n° 019/2023; Law n° 062/2024 governing evidence; and Law n° 45/2011 governing contracts. [`REPRODUCE.md`](REPRODUCE.md) and [`data/depth-versions.json`](data/depth-versions.json) name the Gazette file behind every version, with its SHA-256.
+**What is in it now:** the Constitution (its 2015 and 2023 revisions), the main codes (the Penal Code, criminal and civil procedure, labour, persons and family, land, companies, contracts, evidence) and the laws, organic laws, decree-laws and presidential, prime minister's and ministerial orders of the Official Gazette that the Rwanda Law Reform Commission publishes with a readable English text, each as enacted. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; every commit names its Gazette file and SHA-256.
 
-Each act is a folder with one file per article, one paragraph per line, plus `enacting-formula.md` (the title and enacting words): `law-2020-017/art-021-bis.md` is Article 21 bis of the public servants statute, on maternity and paternity leave; the Constitution is in `constitution/`, with its `preamble.md`.
+Each act is a folder by type, year and number with one file per article, one paragraph per line, plus `enacting-formula.md` (the title and enacting words): `laws/2020/017-establishing-the-general-statute-governing-public-servants/art-021-bis.md` is Article 21 bis of the public servants statute, on maternity and paternity leave; the Penal Code is `laws/2018/068-determining-offences-and-penalties-in-general/`; the Constitution is in `constitution/`, with its `preamble.md`.
 
-The text is the English column of the trilingual Official Gazette (Kinyarwanda, English, French), read from each PDF's own text layer, with no OCR. The Kinyarwanda and French texts are not part of this record.
+The text is the English column of the trilingual Official Gazette (Kinyarwanda, English, French), read from each PDF's own text layer, with no OCR of ours; where that layer is the publisher's own OCR of a scan, the commit says so (`Text-source: publisher OCR`). The Kinyarwanda and French texts are not part of this record.
 
 ## Questions as git commands
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 21 bis of the public servants statute | `git log -p --word-diff -- law-2020-017/art-021-bis.md` |
-| Which law wrote each line of Article 21 bis? | `git blame law-2020-017/art-021-bis.md` |
-| Every version of the public servants statute, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- law-2020-017` |
-| Article 21 bis as in force on 1 January 2024 | `python tools/on_date.py 2024-01-01 law-2020-017 21bis` |
+| Every change to Article 21 bis of the public servants statute | `git log -p --word-diff --follow -- laws/2020/017-establishing-the-general-statute-governing-public-servants/art-021-bis.md` |
+| Which law wrote each line of Article 21 bis? | `git blame laws/2020/017-establishing-the-general-statute-governing-public-servants/art-021-bis.md` |
+| Every version of the public servants statute, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- laws/2020/017-establishing-the-general-statute-governing-public-servants` |
+| Article 21 bis as in force on 1 January 2024 (in a global-law clone, below) | `python3 tools/law.py show 2024-01-01 rwanda/national/acts/laws/2020/017-establishing-the-general-statute-governing-public-servants/art-021-bis.md` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add rwanda/national/acts
-python3 tools/law.py show 2026-01-01 rwanda/national/acts/law-2020-017/art-021-bis.md
+python3 tools/law.py show 2026-01-01 rwanda/national/acts/laws/2020/017-establishing-the-general-statute-governing-public-servants/art-021-bis.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -47,36 +47,37 @@ Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local M
 
 Each commit is dated at noon, Africa/Kigali (UTC+2, no summer time), on the day the version took effect, and carries it in its `In-force:` trailer:
 
-- every law here comes into force on the day it is published in the Official Gazette (the Constitution on promulgation and publication), as its own commencement article says; the day is the one the Gazette's running head prints ("Official Gazette n° Special of 24/04/2026"), and the commit records both (`Evidence:` or `In-force-basis:`);
+- the day is the one each text's own commencement article names: almost always the day of its publication in the Official Gazette (the Constitution on promulgation and publication), which the Gazette's running head prints ("Official Gazette n° Special of 24/04/2026"); otherwise the day of its signature, a stated day, or a number of days after publication. The commit records the article and the head (`Evidence:` or `In-force-basis:`, `Published:`), and a text whose commencement cannot be read is held, not dated;
 - Law n° 019/2020 also says it "takes effects as of 8 October 2020", before it was published: its commit keeps the day it came into force, 20 November 2020, and records the earlier day in `Takes-effect:`;
-- the six commits of the evidence, contracts, criminal procedure and companies laws were added after all the others: they carry the in-force day as author date, but their committer date, which `git log --before` reads, is 2026-10-28. Ask for a date with `tools/on_date.py`.
+- the six commits of the evidence, contracts, criminal procedure and companies laws were added after all the others: they carry the in-force day as author date, but their committer date, which `git log --before` reads, is 2026-10-28. The laws and orders added from 2026-11-27 carry the in-force day as both dates, and are appended after the earlier commits, not in date order. Ask for a date with global-law's `tools/law.py show`.
 
 Each change is credited to the law that made it (`Law n° 052/2024`, at an address that cannot exist, `law-2024-052@amategeko.invalid`), and the first version of an act to the act as enacted. The Constitution's two versions are credited as wholes, to the 2015 revision and to the Revision of 2023, which restates and renumbers it: an `art-NNN.md` file can hold a different provision after 2023.
 
 ## How it is checked
 
-- `tools/check_repo.py` rebuilds every version from the Gazette PDFs and compares each file, byte for byte, with the extraction of its official text; a word check compares each text with the words of the PDF column itself. It expects all 12 law commits, each with its recorded author, day and source SHA-256.
+- The laws and orders added from 2026-11-27 are built by the runner described in [`REPRODUCE.md`](REPRODUCE.md): an article sequence that is not 1 to N (after the two repairs it records: a misprinted number and a heading run into the article before), a missing commencement article or an unread layout holds the text; the folder `README.md` and the commit name the Gazette file and its SHA-256.
+- `tools/check_repo.py` (written for the first builds, before the folders were renamed) rebuilds every version from the Gazette PDFs and compares each file, byte for byte, with the extraction of its official text; a word check compares each text with the words of the PDF column itself. It expects all 12 law commits, each with its recorded author, day and source SHA-256.
 - An amending law is replayed only where its article is printed in one of three forms ("is amended as follows", "is inserted to read as follows", "is repealed"); any other wording stops the build, and articles the law does not name must stay byte-identical.
 - Rebuilding from the cached sources gives the same commit hashes (`tools/build.py --verify-rebuild`), and `tools/test_repo.py` checks blame, the dated tool and `git log --follow` on amended articles (see [`REPRODUCE.md`](REPRODUCE.md)).
 - [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **Most Rwandan law.** Only these six acts: no other laws, no Presidential, Prime Minister's or Ministerial Orders, and no case law.
+- **Every law and order.** Texts printed one language after another (most before about 2010), scans without a text layer, texts in French or Kinyarwanda only (colonial and early texts), treaties, and texts whose article sequence or commencement could not be read are held; there is no case law here.
 - **The Constitution before 2015.** The 2003 text and its amendments of 2003, 2005, 2008 and 2010 are on amategeko.gov.rw only as scans, with no checkable text layer.
 - **Official consolidations.** The versions after an amending law are replayed from it, not checked against an official consolidation (none is published for the public servants statute); there, where an amending law restates only an article's body, the heading stays as enacted.
-- **Every later amendment.** Only the amending laws named above are applied; whether the evidence, contracts, criminal procedure and companies laws have been amended otherwise has not been checked.
+- **Consolidated texts.** Apart from the replayed amendments of the first builds (public servants statute, criminal procedure, companies), each amending law is its own folder as enacted: its changes are not applied to the law it amends. Laws the Commission lists as no longer in force are kept as enacted (their commit says so); the day of their repeal is not recorded.
 - **Changes within a line.** Each paragraph is one line, so blame credits a whole paragraph; use `git log -p --word-diff` for the words.
 
 ## Sources
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
-| [amategeko.gov.rw](https://amategeko.gov.rw) (Rwanda Law Reform Commission) | Official Gazette PDFs, served through the Commission's open API | each law as published in the Gazette | The English column of 12 trilingual Gazette texts; each file's id and SHA-256 are in `REPRODUCE.md` and `data/depth-versions.json` |
+| [amategeko.gov.rw](https://amategeko.gov.rw) (Rwanda Law Reform Commission) | Official Gazette PDFs, served through the Commission's open API | each law as published in the Gazette | The English column of trilingual Gazette texts; each file's id and SHA-256 are in its commit and folder `README.md` (the first builds also in `REPRODUCE.md` and `data/depth-versions.json`) |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). No licence is granted: amategeko.gov.rw's terms say the legislation on it is the property of the Rwanda Law Reform Commission (RLRC), and that its texts do not replace those published in the Official Gazette of the Republic of Rwanda, the authentic text; the reuse terms are unclear. The tools in `tools/` are by Lexifina.
+See [`LICENSE`](LICENSE). Lexifina's work here is CC0. The law texts are official texts of a legislative and administrative nature, which Rwanda's copyright protection does not extend to (Law n° 055/2024 on the protection of intellectual property, Article 282(a)); amategeko.gov.rw's terms say the legislation on it is the property of the Rwanda Law Reform Commission (RLRC), and that its texts do not replace those published in the Official Gazette of the Republic of Rwanda, the authentic text.
 
 No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts and documentation were written with an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
