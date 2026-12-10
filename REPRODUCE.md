@@ -43,8 +43,7 @@ and is listed in extract.py's docstring:
 - paragraph breaks by line pitch, with a declared rule at page breaks
 - structure from "CHAPTER", "Section", "Subsection" and "Article" paragraphs
 
-No AI writes or edits any text, and no model runs at build time. The builder was written with an AI coding agent
-(Claude, Anthropic; model Opus 5.5, via Claude Code).
+No AI writes or edits any text, and no model runs at build time. The builder was written with an AI coding agent.
 
 ## Replay (tools/build.py)
 
